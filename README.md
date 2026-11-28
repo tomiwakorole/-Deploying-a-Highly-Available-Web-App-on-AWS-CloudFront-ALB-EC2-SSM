@@ -1,5 +1,5 @@
 # -Deploying-a-Highly-Available-Web-App-on-AWS-CloudFront-ALB-EC2-SSM
-
+## Architecture
 A production-grade, highly available web application deployed on AWS using a 
 secure, scalable multi-layer architecture. The app is served globally via
 Amazon CloudFront, load balanced across two EC2 instances(on two regionns) running Nginx, 
