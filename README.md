@@ -1,4 +1,4 @@
-# -Deploying-a-Highly-Available-Web-App-on-AWS-CloudFront-ALB-EC2-SSM
+# Deploying-a-Highly-Available-Web-App-on-AWS-CloudFront-ALB-EC2-SSM
 ## Architecture
 A production-grade, highly available web application deployed on AWS using a 
 secure, scalable multi-layer architecture. The app is served globally via
